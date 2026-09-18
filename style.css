@@ -143,12 +143,19 @@ nav ul li a:hover {
 .group {
   display: flex;
   gap: 20px;
-  animation: scrolling 40s linear infinite;
+  padding-right: 20px;
+  animation: scrolling 20s linear infinite;
 }
 
 @keyframes scrolling {
   0% { transform: translateX(0); }
   100% { transform: translateX(-100%); }
+}
+
+.carrusel {
+  &:hover .group {
+  animation-play-state: paused;
+  }
 }
 
 /* ====== FOOTER CON GRID ====== */
