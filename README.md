@@ -1,2 +1,0 @@
-# multigametechsolutions
-github page
